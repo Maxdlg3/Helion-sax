@@ -38,13 +38,23 @@
   </url>
   <url>
     <loc>https://helionsax.com/entreprise/</loc>
-    <lastmod>2026-08-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://helionsax.com/images/elion-sax-soiree-privee.jpeg</image:loc>
       <image:title>Saxophoniste événementiel entreprise Paris Hélion Sax</image:title>
       <image:caption>Saxophoniste pour événements d'entreprise et soirées privées à Paris</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helionsax.com/images/sezane/duo-saxophone-guitare-boutique-sezane.webp</image:loc>
+      <image:title>Duo saxophone et guitare pour Sézane</image:title>
+      <image:caption>Duo saxophone et guitare live pour la maison de mode Sézane, soirée de Noël en boutique à Paris</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://helionsax.com/images/sezane/concert-intimiste-sezane.webp</image:loc>
+      <image:title>Concert live chez Sézane, Paris</image:title>
+      <image:caption>Concert intimiste saxophone et guitare lors d'un événement de marque Sézane à Paris</image:caption>
     </image:image>
   </url>
   <url>
